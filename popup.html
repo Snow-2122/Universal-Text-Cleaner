@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Universal Text Cleaner</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <div class="container">
+      <header>
+        <h1>Universal Text Cleaner</h1>
+        <button
+          id="themeToggle"
+          class="theme-btn"
+          title="Toggle Dark/Light Mode"
+        >
+          🌓
+        </button>
+      </header>
+
+      <main>
+        <div class="input-group">
+          <textarea
+            id="textInput"
+            placeholder="Paste your text here or wait for auto-paste..."
+            autofocus
+          ></textarea>
+          <div class="stats-bar" id="statsBar">0 chars | 0 words | 0 lines</div>
+        </div>
+
+        <div class="controls">
+          <!-- Case Buttons -->
+          <div class="case-buttons">
+            <button class="btn small" id="btnUpper" title="UPPERCASE">
+              AA
+            </button>
+            <button class="btn small" id="btnLower" title="lowercase">
+              aa
+            </button>
+            <button class="btn small" id="btnTitle" title="Title Case">
+              Aa
+            </button>
+            <button class="btn small" id="btnSentence" title="Sentence case">
+              A.a
+            </button>
+          </div>
+
+          <div class="toggles-section">
+            <h3>List Tools</h3>
+            <label class="toggle-row">
+              <span>Remove Duplicate Lines 📋</span>
+              <input type="checkbox" id="removeDuplicateLines" />
+              <span class="slider"></span>
+            </label>
+            <label class="toggle-row">
+              <span>Remove Empty Lines 🗑️</span>
+              <input type="checkbox" id="removeEmptyLines" />
+              <span class="slider"></span>
+            </label>
+
+            <div class="button-row">
+              <button class="btn small" id="btnSortAsc" title="Sort A-Z">
+                Sort A-Z ⬇️
+              </button>
+              <button class="btn small" id="btnSortDesc" title="Sort Z-A">
+                Sort Z-A ⬆️
+              </button>
+            </div>
+          </div>
+
+          <div class="toggles-section">
+            <h3>Cleaning Options</h3>
+
+            <label class="toggle-row">
+              <span>Remove Emojis 🚫</span>
+              <input type="checkbox" id="removeEmojis" />
+              <span class="slider"></span>
+            </label>
+
+            <label class="toggle-row">
+              <span>Remove Bullets (•, -, *) 📝</span>
+              <input type="checkbox" id="removeBullets" />
+              <span class="slider"></span>
+            </label>
+
+            <label class="toggle-row">
+              <span>Convert Tabs to Spaces ↹</span>
+              <input type="checkbox" id="convertTabs" />
+              <span class="slider"></span>
+            </label>
+
+            <label class="toggle-row">
+              <span>Collapse Multiple Spaces ↔</span>
+              <input type="checkbox" id="collapseSpaces" />
+              <span class="slider"></span>
+            </label>
+            <label class="toggle-row">
+              <span>Preserve Paragraph Breaks ¶</span>
+              <input type="checkbox" id="preserveParagraphs" checked />
+              <span class="slider"></span>
+            </label>
+            <label class="toggle-row">
+              <span>Strip HTML / Code &lt;/&gt;</span>
+              <input type="checkbox" id="stripHtml" />
+              <span class="slider"></span>
+            </label>
+          </div>
+
+          <!-- Find & Replace -->
+          <div class="toggles-section">
+            <h3>Find & Replace</h3>
+            <div class="find-replace-row">
+              <input
+                type="text"
+                id="findInput"
+                placeholder="Find"
+                class="input-tiny"
+              />
+              <span class="arrow">→</span>
+              <input
+                type="text"
+                id="replaceInput"
+                placeholder="Replace"
+                class="input-tiny"
+              />
+            </div>
+          </div>
+
+          <div class="actions">
+            <button id="cleanBtn" class="btn primary">Clean Text ✨</button>
+            <button id="copyBtn" class="btn secondary">Copy Cleaned 📋</button>
+            <button id="undoBtn" class="btn text-only" title="Undo last action">
+              ↩ Undo
+            </button>
+            <button id="clearBtn" class="btn text-only">Clear</button>
+          </div>
+        </div>
+      </main>
+    </div>
+    <script src="cleaner.js"></script>
+    <script src="popup.js"></script>
+  </body>
+</html>
