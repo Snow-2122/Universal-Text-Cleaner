@@ -1,69 +1,91 @@
 # Universal Text Cleaner 🧹✨
 
+![Extension Screenshot](assets/screenshot.jpg)
+
 **Universal Text Cleaner** is a powerful, privacy-focused Chrome Extension designed to boost productivity by providing advanced text formatting, case conversion, and cleaning tools right in your browser.
 
-Unlike basic text tools, this extension features **Smart Logic** for linguistically accurate capitalization, **Draft Persistence** to save your work automatically, and a modern, responsive UI.
+> **Note**: This extension runs entirely offline. Your text never leaves your browser.
 
-## 🚀 Features
+## 🌟 Key Features
 
-### 🔠 Advanced Case Conversion
+### 🔠 Smart Case Conversion
 
-- **Smart Title Case**: Capitalizes major words but keeps minor words (a, an, the, for, etc.) lowercase unless they start a sentence. Correctly handles punctuation (`.`, `:`, `?`) and quotes.
-- **Smart Sentence Case**: Intelligently normalizes text, handling proper nouns inside quotes and fixing accidental caps lock usage.
-- **UPPER CASE** & **lower case**: Standard conversions with persistent history tracking.
-- **Acronym Preservation**: Unique "Lossless Switching" logic ensures that acronyms (e.g., "NASA", "AI") are remembered even when converting to lowercase and back.
+Stop worrying about capitalization rules. Our algorithms handle the nuance for you.
 
-### 💾 State Persistence (Draft Saving)
+- **Smart Title Case**: Automatically capitalizes major words while keeping minor words (like _a, an, the, in, on_) lowercase, unless they start a sentence or follow punctuation.
+- **Smart Sentence Case**: Intelligently normalizes text while preserving proper nouns, acronyms, and quotes.
+- **Acronym Preservation**: Unique "Lossless Switching" logic ensures that acronyms (e.g., "NASA", "USA") are remembered even when converting to lowercase and back.
 
-- **Auto-Save**: Never lose your text! The extension automatically saves your input and history.
-- **Workflow Continuity**: You can copy text, close the popup, open a new tab, and reopen the extension to find your text exactly as you left it.
-- **Window Switching**: Perfect for complex workflows requiring copying/pasting between multiple windows.
+### 💾 Draft Persistence (Auto-Save)
 
-### 🛠️ Powerful Cleaning Tools
+Never lose your work to a closed tab again.
 
-- **Remove Emojis**: Strip all emojis from text.
-- **Remove Bullets**: Clean up lists copied from slides or documents.
-- **Convert Tabs to Spaces**: Standardize indentation.
-- **Collapse Spaces**: Fix accidental double spacing.
-- **Strip HTML**: Remove hidden tags from web content.
-- **Deduplicate Lines**: Remove duplicate entries from lists.
-- **Sort Lines**: Alphabetically sort lists (Ascending/Descending).
+- **Auto-Save**: Everything you type or convert is saved instantly to your local storage.
+- **State Restoration**: Close the popup, switch tabs, or even restart your browser—your text (and undo history) will be waiting for you.
+- **Clipboard Intelligence**: Automatically detects if you've copied new text, but respects your current draft if you're in the middle of editing.
 
-### ⚡ Modern UX
+### 🛠️ Professional Cleaning Tools
 
-- **Toast Notifications**: sleek, animated feedback for every action.
-- **Dark Mode**: Auto-detects system preference and includes a manual toggle.
-- **Undo/Redo**: Full history stack for peace of mind.
-- **Zero Tracking**: Runs entirely offline in your browser.
+Clean up messy text copied from PDFs, websites, or emails in seconds.
 
-## 📥 Installation
+- **Remove Emojis**: Strip distracting emojis for professional documents.
+- **Remove Bullets**: Turn bulleted lists into plain text paragraphs.
+- **Convert Tabs to Spaces**: perfect for code snippets or standardizing indentation.
+- **Collapse Spaces**: Fix accidental double/triple spacing.
+- **Strip HTML**: Remove hidden tags, links, and formatting from web content.
+- **Deduplicate Lines**: Instantly remove duplicate entries from lists.
+- **Sort Lines**: Organize lists Alphabetically (A-Z or Z-A).
 
-1.  **Clone or Download** this repository.
-2.  Open Chrome and navigate to `chrome://extensions/`.
-3.  Enable **Developer Mode** (toggle in the top right).
-4.  Click **Load unpacked**.
-5.  Select the folder containing this project (`Universal_Text_Cleaner`).
-6.  The extension is now installed! Pin it to your toolbar for easy access.
+## 🎨 Modern User Experience
 
-## 📖 Usage Guide
-
-1.  **Paste Text**: Click the icon to open. Text on your clipboard is automatically detected (optional).
-2.  **Convert**: Click `Upper`, `Lower`, `Title`, or `Sentence` to transform text instantly.
-3.  **Clean**: Toggle options like `Remove Emojis` or `Strip HTML`, then click **Clean Text**.
-4.  **Copy**: Click the **Copy** button to grab your result.
-5.  **Undo**: Made a mistake? Hit the Undo button (⎌) to revert.
-
-## 🛠️ Technology Stack
-
-- **Core**: Vanilla JavaScript (ES6+)
-- **UI**: HTML5, CSS3 (Variables, Flexbox/Grid)
-- **Storage**: Chrome Storage API (Local)
-- **Manifest**: V3
-
-## 📝 License
-
-This project is open source and available under the [MIT License](LICENSE).
+- **Toast Notifications**: Get instant, animated feedback for every action.
+- **Dark/Light Mode**: Matches your system theme automatically, with a manual toggle for night owls.
+- **Undo/Redo**: A robust history stack lets you experiment fearlessly.
 
 ---
 
-_Made with ❤️ by [Your Name]_
+## 📥 Installation
+
+### From GitHub (Developer Mode)
+
+1.  **Download** this repository (Code -> Download ZIP) and unzip it, or clone it via git:
+    ```bash
+    git clone https://github.com/Snow-2122/Universal-Text-Cleaner.git
+    ```
+2.  Open Chrome and navigate to `chrome://extensions/`.
+3.  Enable **Developer Mode** (toggle in the top right corner).
+4.  Click **Load unpacked**.
+5.  Select the `Universal_Text_Cleaner` folder you just downloaded.
+6.  🎉 The extension is now installed! Pin it to your toolbar for easy access.
+
+## 📖 How to Use
+
+1.  **Click the Icon**: Open the extension from your browser toolbar.
+2.  **Input Text**: Type directly, paste manually, or let the auto-paste feature grab your clipboard.
+3.  **Convert**: Use the top row of buttons (`Upper`, `Lower`, `Title`, `Sentence`) to transform your text.
+4.  **Clean**: Toggle specific cleaning options (e.g., `Remove Emojis`) and click **Clean Text**.
+5.  **Refine**: Use **Find & Replace** for specific words.
+6.  **Copy**: Hit the **Copy** button to grab the polished result.
+
+## 💻 Technology Stack
+
+Built with performance and privacy in mind.
+
+- **Core**: Vanilla JavaScript (ES6+) - No heavy frameworks.
+- **Storage**: Chrome Storage API (Local) - For persistence.
+- **Styling**: CSS3 with CSS Variables for theming.
+- **Manifest**: V3 compliant.
+
+## 🤝 Contributing
+
+Contributions are welcome! If you have an idea for a new feature or found a bug:
+
+1.  Fork the repository.
+2.  Create your feature branch (`git checkout -b feature/AmazingFeature`).
+3.  Commit your changes (`git commit -m 'Add some AmazingFeature'`).
+4.  Push to the branch (`git push origin feature/AmazingFeature`).
+5.  Open a Pull Request.
+
+## 📄 License
+
+Distributed under the MIT License. See `LICENSE` for more information.
